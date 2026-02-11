@@ -1,0 +1,87 @@
+.innovation-section {
+  padding: 180px 0 120px 0;   /* left padding hata diya */
+  background: #f5f5f5;
+  overflow-x: hidden;
+}
+
+/* Container */
+.innovation-container {
+  width: 100%;
+}
+
+/* BIG HEADING */
+.innovation-heading {
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #111;
+  margin-bottom: 300px;
+
+  /* Image ke left start ke upar align karne ke liye */
+  padding-left: 250px;
+}
+
+/* IMAGE WRAPPER */
+.innovation-image-wrapper {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-top: 120px;
+}
+
+/* IMAGE */
+.innovation-image {
+  width: 85%;
+  height: 750px;        /* 👈 yaha manually height change kar sakta hai */
+  object-fit: cover;
+
+  /* Only left side rounded */
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+
+  display: block;
+  margin-left: auto;    /* image right me shift hogi */
+}
+
+/* CAPTION */
+.innovation-caption {
+  margin-top: 24px;          /* image se thoda gap */
+  font-size: 18px;           /* bada text */
+  line-height: 1.6;          /* proper spacing */
+  color: #1a1a1a;            /* darker text */
+  max-width: 720px;          /* line width control */
+  padding-left: 250px;       /* image alignment ke saath match */
+  font-weight: 400;
+}
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .innovation-heading {
+    font-size: 60px;
+    padding-left: 60px;
+  }
+
+  .innovation-caption {
+    padding-left: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .innovation-section {
+    padding: 120px 0;
+  }
+
+  .innovation-heading {
+    font-size: 40px;
+    padding-left: 40px;
+  }
+
+  .innovation-caption {
+    padding-left: 40px;
+  }
+
+  .innovation-image {
+    height: 400px;
+    width: 100%;
+    border-radius: 0;
+  }
+}

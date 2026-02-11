@@ -1,0 +1,42 @@
+.hero {
+  min-height: calc(100vh - 90px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 28px;
+}
+
+.hero p {
+  max-width: 640px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 42px;
+}
+
+.cta-btn {
+  padding: 22px 70px;
+  background: #e6007e;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-link {
+  margin-top: 26px;
+  font-size: 15px;
+  color: #e6007e;
+  text-decoration: underline;
+}

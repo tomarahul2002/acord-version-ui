@@ -1,0 +1,75 @@
+.faq-section {
+  background: #6f7078;
+  padding: 140px 80px;
+  color: #fff;
+}
+
+.faq-container {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 120px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* LEFT SIDE */
+.faq-left h2 {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+  color: #e5e5e5;
+}
+
+/* RIGHT SIDE */
+.faq-right {
+  width: 100%;
+}
+
+/* EACH ITEM */
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 18px 0;   /* 🔥 Yahi main control hai spacing ka */
+}
+
+/* QUESTION ROW */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-question h4 {
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.icon {
+  font-size: 22px;
+  font-weight: 300;
+}
+
+/* ANSWER */
+.faq-answer {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #eaeaea;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .faq-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .faq-left h2 {
+    font-size: 48px;
+  }
+}
+
+.faq-description{
+    font-size: 20px;
+}

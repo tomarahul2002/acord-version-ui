@@ -1,0 +1,49 @@
+.navbar {
+  height: 90px;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT SIDE GROUP */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 60px;   /* space between logo and links */
+}
+
+/* LOGO */
+.logo-box img {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* RIGHT BUTTON */
+.contact-btn {
+  height: 44px;
+  padding: 0 30px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
